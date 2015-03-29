@@ -73,6 +73,7 @@ jekyll serve -w
 `` 
 
 E acesse http://localhost:400 para verificar o seu post.
+(você precisa ter o [bundler][2] instalado)
 
 * Verifique que o seu post está bem formatado e seu erros de digitação e submeta um *pull request*.
 
@@ -83,3 +84,4 @@ Quando você submeter o pull request, todas com acesso de commit no Blog Pyladie
 Qualquer dúvida ou problema que você encontre ao tentar seguir esses passos, por favor, entre em contato :)
 
 [1]: http://daringfireball.net/projects/markdown/syntax
+[2]: http://bundler.io/
